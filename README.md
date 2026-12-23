@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Mohamed Elgohary 👋
 
-<!--
-**mohamedelgohary883/mohamedelgohary883** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Flutter Developer**. I build mobile applications with clean architecture, offline-first data, and polished UI — from Figma design to a signed release build.
 
-Here are some ideas to get you started:
+## 🚀 Featured Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🍳 Wasafatk — Arabic Recipe App
+A complete Arabic (RTL) recipe app with 100 mostly Egyptian recipes, smart Arabic search, favorites, a step-by-step cooking mode with serving-scaled ingredients, a shopping list, and daily notifications. Works fully offline with a local recipe catalogue, synced with Firebase/Firestore when online.
+
+- **Live demo:** https://wasafatk.vercel.app
+- **Privacy policy:** https://wasafatk-privacy.vercel.app
+- **Stack:** Flutter · Dart · Cubit · Firebase/Firestore · Hive
+- **Quality:** 297 automated tests · light & dark themes · release-signed App Bundle, preparing for Google Play
+
+### 🍔 YumQuick — Food Delivery App
+A 38-screen food delivery app implemented from a Figma UI design: onboarding, home, menu, cart, checkout, order tracking, reviews, profile, and support. Local persistence keeps cart, favorites, orders, and profile across restarts — no backend required.
+
+- **Stack:** Flutter · Dart · Cubit · go_router · get_it
+- **Quality:** 20 automated tests · every Dart file under 200 lines with reusable widgets
+
+### 🌿 GreenCedes — Graduation Project (Mobile App)
+The mobile app for a greenhouse inspection system: workers capture bed photos (camera/QR/GPS), the system returns segmentation cover percentages, and the app turns them into bed-level alerts and tasks with before/after confirmation. My role is the Flutter mobile application.
+
+- **Stack:** Flutter · Dart · REST API · offline upload queue · QR scanning · GPS
+
+> The source code of these projects is kept in private repositories. Live demos are linked above where available, and I am happy to walk through the code in an interview.
+
+## 🛠️ Skills
+
+- **Mobile:** Flutter, Dart, Cubit/BLoC state management, go_router, get_it
+- **Data & backend:** Firebase/Firestore, REST APIs, Hive/local persistence, offline-first design
+- **UI/UX:** Arabic RTL interfaces, dark mode, accessibility (WCAG contrast, 48dp touch targets), Figma-to-Flutter implementation
+- **Quality & release:** unit/widget testing, static analysis, release signing, App Bundles, Google Play preparation
+
+## 📫 Contact
+
+- **Email:** mohamedelgohary883@gmail.com
+- **GitHub:** https://github.com/mohamedelgohary883

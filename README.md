@@ -15,6 +15,7 @@ A complete Arabic (RTL) recipe app with 100 mostly Egyptian recipes, smart Arabi
 ### 🍔 YumQuick — Food Delivery App
 A 38-screen food delivery app implemented from a Figma UI design: onboarding, home, menu, cart, checkout, order tracking, reviews, profile, and support. Local persistence keeps cart, favorites, orders, and profile across restarts — no backend required.
 
+- **Live demo:** https://yumquick-three.vercel.app
 - **Stack:** Flutter · Dart · Cubit · go_router · get_it
 - **Quality:** 20 automated tests · every Dart file under 200 lines with reusable widgets
 

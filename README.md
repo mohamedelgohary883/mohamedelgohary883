@@ -19,6 +19,14 @@ A 38-screen food delivery app implemented from a Figma UI design: onboarding, ho
 - **Stack:** Flutter · Dart · Cubit · go_router · get_it
 - **Quality:** 20 automated tests · every Dart file under 200 lines with reusable widgets
 
+### 🕌 Riwaq — Quran, Hadith & Adhkar App
+An Arabic (RTL) Islamic app: full Quran reader with search and highlighting, khatma tracking with daily wird markers, a memorization (hifz) path covering all 114 surahs with spaced review, audio recitation with offline downloads, prayer times with exact-alarm notifications, qibla direction, hadith and adhkar collections. Everything is stored locally — no accounts, no ads, no tracking.
+
+- **Live demo:** https://riwaq-eta.vercel.app
+- **Privacy policy:** https://riwaq-privacy.vercel.app
+- **Stack:** Flutter · Dart · Cubit · Drift (SQLite) · local notifications
+- **Quality:** 229 automated tests · light & dark themes · every Dart file under 200 lines · release-signed App Bundle, preparing for Google Play
+
 ### 🌿 GreenCedes — Graduation Project (Mobile App)
 The mobile app for a greenhouse inspection system: workers capture bed photos (camera/QR/GPS), the system returns segmentation cover percentages, and the app turns them into bed-level alerts and tasks with before/after confirmation. My role is the Flutter mobile application.
 

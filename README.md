@@ -5,11 +5,11 @@
 ## 🚀 Featured Projects
 
 ### 🍳 Wasafatk — Arabic Recipe App
-A complete Arabic (RTL) recipe app with 100 mostly Egyptian recipes, smart Arabic search, favorites, a step-by-step cooking mode with serving-scaled ingredients, a shopping list, and daily notifications. Works fully offline with a local recipe catalogue, synced with Firebase/Firestore when online.
+A complete Arabic (RTL) recipe app with 100+ mostly Egyptian recipes, smart Arabic search, favorites, a step-by-step cooking mode with serving-scaled ingredients, a shopping list, and daily notifications. Works fully offline with a local recipe catalogue, synced with Firebase/Firestore when online.
 
 - Project showcase: https://github.com/mohamedelgohary883/wasafatk-showcase
 - **Stack:** Flutter · Dart · Cubit · Firebase/Firestore · Hive
-- **Quality:** 297 automated tests · light & dark themes · release-signed App Bundle, preparing for Google Play
+- **Quality:** 298 automated tests · light & dark themes · release-signed App Bundle, preparing for Google Play
 
 ### 🍔 YumQuick — Food Delivery App
 A 38-screen food delivery app implemented from a Figma UI design: onboarding, home, menu, cart, checkout, order tracking, reviews, profile, and support. Local persistence keeps cart, favorites, orders, and profile across restarts — no backend required.
@@ -22,10 +22,10 @@ A 38-screen food delivery app implemented from a Figma UI design: onboarding, ho
 An Arabic (RTL) Islamic app: full Quran reader with search and highlighting, khatma tracking with daily wird markers, a memorization (hifz) path covering all 114 surahs with spaced review, audio recitation with offline downloads, prayer times with exact-alarm notifications, qibla direction, hadith and adhkar collections. Everything is stored locally — no accounts, no ads, no tracking.
 
 - Project showcase: https://github.com/mohamedelgohary883/riwaq-showcase
-- **Stack:** Flutter · Dart · Cubit · Drift (SQLite) · local notifications
+- **Stack:** Flutter · Dart · Cubit · Hive · local notifications
 - **Quality:** 229 automated tests · light & dark themes · every Dart file under 200 lines · release-signed App Bundle, preparing for Google Play
 
-> The source code of these projects is kept in private repositories. Live demos are linked above where available, and I am happy to walk through the code in an interview.
+> The source code of these projects is kept in private repositories. Each showcase page above includes a live demo, screenshots, architecture, and technical decisions, and I am happy to walk through the code in an interview.
 
 ## 🛠️ Skills
 

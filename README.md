@@ -8,6 +8,7 @@
 A complete Arabic (RTL) recipe app with 100 mostly Egyptian recipes, smart Arabic search, favorites, a step-by-step cooking mode with serving-scaled ingredients, a shopping list, and daily notifications. Works fully offline with a local recipe catalogue, synced with Firebase/Firestore when online.
 
 - **Live demo:** https://wasafatk.vercel.app
+- **Download APK:** https://drive.google.com/file/d/1PZ7cD0VBYqB_8t5uEzo0YSTbGYv6waMD/view?usp=drivesdk
 - **Privacy policy:** https://wasafatk-privacy.vercel.app
 - **Stack:** Flutter · Dart · Cubit · Firebase/Firestore · Hive
 - **Quality:** 297 automated tests · light & dark themes · release-signed App Bundle, preparing for Google Play
@@ -16,6 +17,7 @@ A complete Arabic (RTL) recipe app with 100 mostly Egyptian recipes, smart Arabi
 A 38-screen food delivery app implemented from a Figma UI design: onboarding, home, menu, cart, checkout, order tracking, reviews, profile, and support. Local persistence keeps cart, favorites, orders, and profile across restarts — no backend required.
 
 - **Live demo:** https://yumquick-three.vercel.app
+- **Download APK:** https://drive.google.com/file/d/10dCwwDXy6zv7dAPdqhK7HCimjxz38ONW/view?usp=drivesdk
 - **Stack:** Flutter · Dart · Cubit · go_router · get_it
 - **Quality:** 20 automated tests · every Dart file under 200 lines with reusable widgets
 
@@ -23,6 +25,7 @@ A 38-screen food delivery app implemented from a Figma UI design: onboarding, ho
 An Arabic (RTL) Islamic app: full Quran reader with search and highlighting, khatma tracking with daily wird markers, a memorization (hifz) path covering all 114 surahs with spaced review, audio recitation with offline downloads, prayer times with exact-alarm notifications, qibla direction, hadith and adhkar collections. Everything is stored locally — no accounts, no ads, no tracking.
 
 - **Live demo:** https://riwaq-eta.vercel.app
+- **Download APK:** https://drive.google.com/file/d/1lx4s5rZmHd8UyUIYTocbHx6fzXx2qknR/view?usp=drivesdk
 - **Privacy policy:** https://riwaq-privacy.vercel.app
 - **Stack:** Flutter · Dart · Cubit · Drift (SQLite) · local notifications
 - **Quality:** 229 automated tests · light & dark themes · every Dart file under 200 lines · release-signed App Bundle, preparing for Google Play

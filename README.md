@@ -25,11 +25,6 @@ An Arabic (RTL) Islamic app: full Quran reader with search and highlighting, kha
 - **Stack:** Flutter · Dart · Cubit · Drift (SQLite) · local notifications
 - **Quality:** 229 automated tests · light & dark themes · every Dart file under 200 lines · release-signed App Bundle, preparing for Google Play
 
-### 🌿 GreenCedes — Graduation Project (Mobile App)
-The mobile app for a greenhouse inspection system: workers capture bed photos (camera/QR/GPS), the system returns segmentation cover percentages, and the app turns them into bed-level alerts and tasks with before/after confirmation. My role is the Flutter mobile application.
-
-- **Stack:** Flutter · Dart · REST API · offline upload queue · QR scanning · GPS
-
 > The source code of these projects is kept in private repositories. Live demos are linked above where available, and I am happy to walk through the code in an interview.
 
 ## 🛠️ Skills

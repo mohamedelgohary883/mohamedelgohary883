@@ -7,9 +7,7 @@
 ### 🍳 Wasafatk — Arabic Recipe App
 A complete Arabic (RTL) recipe app with 100 mostly Egyptian recipes, smart Arabic search, favorites, a step-by-step cooking mode with serving-scaled ingredients, a shopping list, and daily notifications. Works fully offline with a local recipe catalogue, synced with Firebase/Firestore when online.
 
-- **Live demo:** https://wasafatk.vercel.app
-- **Download APK:** https://drive.google.com/file/d/1PZ7cD0VBYqB_8t5uEzo0YSTbGYv6waMD/view?usp=drivesdk
-- **Privacy policy:** https://wasafatk-privacy.vercel.app
+- Project showcase: https://github.com/mohamedelgohary883/wasafatk-showcase
 - **Stack:** Flutter · Dart · Cubit · Firebase/Firestore · Hive
 - **Quality:** 297 automated tests · light & dark themes · release-signed App Bundle, preparing for Google Play
 

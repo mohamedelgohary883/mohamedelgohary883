@@ -26,11 +26,11 @@ An Arabic (RTL) Islamic app: full Quran reader with search and highlighting, kha
 - **Quality:** 229 automated tests · light & dark themes · every Dart file under 200 lines · release-signed App Bundle, preparing for Google Play
 
 ### 💰 Masareefy — Personal Expense Tracker
-An Arabic-first personal finance app: record expenses and income in seconds, track your balance and monthly budget, and see category statistics with donut and 6-month bar charts. Everything is stored locally in Hive — no account, no internet, and no demo data: every new account starts completely empty. Instant Arabic/English switching flips the whole layout between RTL and LTR.
+An Arabic-first personal finance app: record expenses, income and savings transfers in seconds, track your available balance and monthly budget, save toward a goal in a piggy bank (حصالة), and see category statistics with donut and 6-month bar charts. Everything is stored locally in Hive — no account, no internet, and no demo data: every new account starts completely empty. Instant Arabic/English switching flips the whole layout between RTL and LTR.
 
 - Project showcase: https://github.com/mohamedelgohary883/masareefy-showcase
 - **Stack:** Flutter · Dart · Cubit · Hive · go_router · get_it
-- **Quality:** 45 automated tests · light, dark & system themes · every Dart file under 200 lines
+- **Quality:** 53 automated tests · light, dark & system themes · every Dart file under 200 lines
 
 > The source code of these projects is kept in private repositories. Each showcase page above includes screenshots, architecture, and technical decisions, and I am happy to walk through the code in an interview.
 

@@ -22,7 +22,7 @@ A 38-screen food delivery app implemented from a Figma UI design: onboarding, ho
 An Arabic (RTL) Islamic app: full Quran reader with search and highlighting, khatma tracking with daily wird markers, a memorization (hifz) path covering all 114 surahs with spaced review, audio recitation with offline downloads, prayer times with exact-alarm notifications, qibla direction, hadith and adhkar collections. Everything is stored locally — no accounts, no ads, no tracking.
 
 - Project showcase: https://github.com/mohamedelgohary883/riwaq-showcase
-- **Stack:** Flutter · Dart · Cubit · Hive · local notifications
+- **Stack:** Flutter · Dart · Cubit · Drift (SQLite) · local notifications
 - **Quality:** 229 automated tests · light & dark themes · every Dart file under 200 lines · release-signed App Bundle, preparing for Google Play
 
 ### 💰 Masareefy — Personal Expense Tracker
